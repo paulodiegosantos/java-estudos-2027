@@ -1,13 +1,5 @@
 package cadastrar.funcionario;
-/*
-Cada funcionário deverá possuir:
-Nome.
-Idade.
-Salário.
-Cargo.
-Situação (ativo/inativo).
 
-*/
 public class Funcionario {
     String nome;
     int idade;
