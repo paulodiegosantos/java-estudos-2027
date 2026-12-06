@@ -5,14 +5,14 @@ Construir uma base sólida na linguagem Java, compreendendo sua sintaxe, seus re
 
 ## Conteúdo estudado em cada semana
 
-| Semana | Conteúdo |
-|---|---|
-| Semana-01 | Ambiente Java, sintaxe, variáveis e operadores |
-| Semana-02 | Estruturas condicionais e operadores lógicos |
-| Semana-03 | Estruturas de repetição |
-| Semana-04 | Métodos e parâmetros |
-| Semana-05 | Arrays e manipulação de dados |
-| Semana-06 | Revisão geral e desafios práticos |
+| Semana                          | Conteúdo                                                                             |
+|---------------------------------|--------------------------------------------------------------------------------------|
+| Semana-01 | Ambiente Java, sintaxe, variáveis e operadores, estruturas condicionais e operadores lógicos |
+| Semana-02                       |                                                                                      |
+| Semana-03                       |                                                               |
+| Semana-04                       |                                               |
+| Semana-05                       |                                            |
+| Semana-06                       |                                          |
 
 ## Organização
 
