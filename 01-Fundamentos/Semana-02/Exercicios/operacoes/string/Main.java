@@ -6,17 +6,6 @@ public class Main {
     public static void main(String[] args) {
         Scanner entrada = new Scanner(System.in);
 
-        /*
-        Requisitos
-        1. Solicitar dois nomes pelo teclado.
-        2. Verificar se algum nome está vazio ou contém apenas espaços.
-        3. Remover espaços externos dos nomes.
-        4. Exibir a quantidade de caracteres de cada nome.
-        5. Comparar os nomes utilizando equals().
-        6. Comparar novamente utilizando equalsIgnoreCase().
-        7. Exibir o primeiro caractere de cada nome utilizando charAt().
-        */
-
         String[] nomes = new String[2];
 
         String novoNome;
